@@ -30,6 +30,10 @@ Gosto de criar soluções que resolvem problemas reais, do levantamento de requi
 | [Goodreads](https://github.com/Kethelems/tp1-goodreads) | TypeScript |
 | [Cinema Challenge](https://github.com/Kethelems/Cinema-Challenge) | Testes de API e interface com Robot Framework |
 
+## Projetos privados
+
+**Sistema de gestão para oficina mecânica:** em uso no dia a dia, com ordens de serviço, orçamentos, pagamentos e fechamento mensal. JavaScript, Supabase e PWA.
+
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kethelem-socoowski)
