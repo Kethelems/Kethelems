@@ -1,55 +1,36 @@
-<!-- Banner com ilustração tech -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/main/intro.gif" alt="Gif tech" width="600"/>
-</div>
+# Olá, eu sou a Kethelem Socoowski 👋
 
-# 👋 Olá, eu sou **Kethelem Socoowski**
+Gosto de criar soluções que resolvem problemas reais, do levantamento de requisitos até o sistema funcionando.
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFRS – Campus Rio Grande** (6º semestre)  
-💼 Conclui recentemente estágio em **AWS & AI for Quality Engineering** na **Compass UOL**  
-💡 "Apaixonada por tecnologia e inovação, com foco em QA e testes, cloud computing e inteligência artificial, sempre em busca de soluções eficientes e aprendizado contínuo.".
+- 🎓 Concluí o curso de **Análise e Desenvolvimento de Sistemas** no **IFRS – Campus Rio Grande**
+- 🔬 Em 2027, começo o **Mestrado em Saúde Pública** na **FURG**
+- 📱 No TCC, desenvolvi um aplicativo e um sistema web para um banco de leite humano
+- 💼 Estagiei em qualidade de software na **Compass UOL**
+- ☁️ **AWS Certified Cloud Practitioner**
 
----
+## Tecnologias
 
-## 🚀 Minhas Habilidades
+**Desenvolvimento**
 
-**Linguagens e Tecnologias**  
-[![Skills](https://skillicons.dev/icons?i=java,js,python,c,php,html,css,react,mysql,postgres,aws)](https://skillicons.dev)
+[![Desenvolvimento](https://skillicons.dev/icons?i=ts,js,react,nestjs,nodejs,java,python,html,css)](https://skillicons.dev)
 
-**Ferramentas e Frameworks de Trabalho**  
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman)](https://skillicons.dev)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+**Bancos de dados e nuvem**
 
+[![Bancos de dados e nuvem](https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,redis,cassandra,aws)](https://skillicons.dev)
 
----
+**Ferramentas e testes**
 
-## 📊 Estatísticas
+[![Ferramentas e testes](https://skillicons.dev/icons?i=git,github,vscode,prisma,jest,postman)](https://skillicons.dev)
 
-<div align="center">
-  
-  ![Kethelems GitHub stats](https://github-readme-stats.vercel.app/api?username=Kethelems&show_icons=true&theme=dark) <img class="img" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kethelems&layout=compact&hide=HTML,CSS,Vue,Roff,Tex" />
+## Projetos em destaque
 
+| Projeto | Tecnologia |
+|---|---|
+| [Sistema de Controle Financeiro Pessoal](https://github.com/Kethelems/Sistema-de-Controle-Financeiro-Pessoal-WEBII) | TypeScript |
+| [Goodreads](https://github.com/Kethelems/tp1-goodreads) | TypeScript |
+| [Cinema Challenge](https://github.com/Kethelems/Cinema-Challenge) | Testes de API e interface com Robot Framework |
 
+## Contato
 
-</div>
-
----
-
-## 💌 Onde me encontrar
-
-<p align="left">
-  <a href="mailto:Kethelemsocoowski@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kethelem-socoowski-082109363/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-✨ Obrigada por visitar meu perfil!  
-💬 Se quiser trocar uma ideia sobre tecnologia, AWS ou projetos interessantes, é só me chamar. 🚀
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kethelem-socoowski)
+[![Gmail](https://img.shields.io/badge/Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kethelemsocoowski@gmail.com)
